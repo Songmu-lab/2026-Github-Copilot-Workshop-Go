@@ -9,8 +9,7 @@
 	"customizations": {
 		"vscode": {
 			"extensions": [
-				"golang.go",
-				"GitHub.copilot"
+				"golang.go"
 			]
 		}
 	},
